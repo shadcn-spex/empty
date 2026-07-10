@@ -1,0 +1,11 @@
+name: empty
+org: shadcn-spex
+version: 0.1.0
+description: "Pins the shadcn/ui Empty contract: six div parts with data-slot attributes, EmptyMedia default/icon variants, and non-interactive empty-state semantics."
+license: MIT
+repository: https://github.com/shadcn-spex/empty
+languages: [en]
+reference:
+  typescript:
+    agent: Claude Code
+    model: claude-fable-5
